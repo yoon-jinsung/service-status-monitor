@@ -8098,5 +8098,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 11. 29. 오후 12:45:31"
+  },
+  {
+    "id": "3b68eccd-7647-4620-8864-3f03ec01e615",
+    "service": "Claude",
+    "type": "recovered",
+    "previous": "minor",
+    "current": "none",
+    "description": "All Systems Operational",
+    "detectedAt": "2026. 12. 1. 오전 5:50:32"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-30T20:45:28.800Z",
+  "lastChecked": "2026-11-30T20:50:32.095Z",
   "services": {
     "GitHub": {
       "indicator": "none",
@@ -37,10 +37,10 @@
       "consecutiveFailures": 0
     },
     "Claude": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "lastChanged": "2026-11-24T00:15:30.882Z",
-      "lastNotified": "2026-11-24T00:15:30.882Z",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "lastChanged": "2026-11-30T20:50:32.095Z",
+      "lastNotified": "2026-11-30T20:50:32.095Z",
       "consecutiveFailures": 0
     }
   }

@@ -8170,5 +8170,14 @@
     "current": "minor",
     "description": "Partially Degraded Service",
     "detectedAt": "2026. 12. 3. 오전 1:30:39"
+  },
+  {
+    "id": "debf092d-9a9d-4f26-b497-982605da2943",
+    "service": "GitHub",
+    "type": "degraded",
+    "previous": "minor",
+    "current": "major",
+    "description": "Partial System Outage",
+    "detectedAt": "2026. 12. 3. 오전 1:51:00"
   }
 ]

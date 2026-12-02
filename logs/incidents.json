@@ -8161,5 +8161,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 2. 오후 9:55:31"
+  },
+  {
+    "id": "d6f07764-6323-43af-ae16-ee8d1763142c",
+    "service": "GitHub",
+    "type": "degraded",
+    "previous": "none",
+    "current": "minor",
+    "description": "Partially Degraded Service",
+    "detectedAt": "2026. 12. 3. 오전 1:30:39"
   }
 ]

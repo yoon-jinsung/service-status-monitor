@@ -1,11 +1,11 @@
 {
-  "lastChecked": "2026-12-02T16:25:36.996Z",
+  "lastChecked": "2026-12-02T16:30:39.546Z",
   "services": {
     "GitHub": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "lastChanged": "2026-12-02T12:55:31.094Z",
-      "lastNotified": "2026-12-02T12:55:31.094Z",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "lastChanged": "2026-12-02T16:30:39.546Z",
+      "lastNotified": "2026-12-02T16:30:39.546Z",
       "consecutiveFailures": 0
     },
     "Notion": {

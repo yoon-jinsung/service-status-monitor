@@ -8134,5 +8134,14 @@
     "current": "minor",
     "description": "Partial System Degradation",
     "detectedAt": "2026. 12. 2. 오후 5:25:39"
+  },
+  {
+    "id": "17983921-93fc-46c8-849b-065a7f6093e1",
+    "service": "Notion",
+    "type": "recovered",
+    "previous": "minor",
+    "current": "none",
+    "description": "All Systems Operational",
+    "detectedAt": "2026. 12. 2. 오후 7:20:32"
   }
 ]

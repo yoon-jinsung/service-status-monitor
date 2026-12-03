@@ -8188,5 +8188,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 3. 오전 4:15:29"
+  },
+  {
+    "id": "fa6bbdd8-191b-4507-a303-786a604de097",
+    "service": "GitHub",
+    "type": "degraded",
+    "previous": "none",
+    "current": "major",
+    "description": "Partial System Outage",
+    "detectedAt": "2026. 12. 3. 오후 8:30:38"
   }
 ]

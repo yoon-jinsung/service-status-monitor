@@ -1,9 +1,9 @@
 {
-  "lastChecked": "2026-12-03T11:45:28.628Z",
+  "lastChecked": "2026-12-03T11:50:31.632Z",
   "services": {
     "GitHub": {
       "indicator": "minor",
-      "description": "Minor Service Outage",
+      "description": "Partially Degraded Service",
       "lastChanged": "2026-12-03T11:45:28.628Z",
       "lastNotified": "2026-12-03T11:45:28.628Z",
       "consecutiveFailures": 0

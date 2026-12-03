@@ -8206,5 +8206,14 @@
     "current": "minor",
     "description": "Minor Service Outage",
     "detectedAt": "2026. 12. 3. 오후 8:45:28"
+  },
+  {
+    "id": "e96268e9-1baa-4160-8ee7-7384ae1df300",
+    "service": "GitHub",
+    "type": "recovered",
+    "previous": "minor",
+    "current": "none",
+    "description": "All Systems Operational",
+    "detectedAt": "2026. 12. 3. 오후 9:00:56"
   }
 ]

@@ -8251,5 +8251,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 7. 오후 4:40:27"
+  },
+  {
+    "id": "7a83135c-7280-461e-af01-aab05b6c061d",
+    "service": "Claude",
+    "type": "degraded",
+    "previous": "none",
+    "current": "major",
+    "description": "Partial System Outage",
+    "detectedAt": "2026. 12. 7. 오후 4:45:27"
   }
 ]

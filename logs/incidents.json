@@ -8278,5 +8278,14 @@
     "current": "major",
     "description": "Partial System Outage",
     "detectedAt": "2026. 12. 8. 오전 4:35:23"
+  },
+  {
+    "id": "79a6f9a2-4b4a-480e-878b-a5c3669e035b",
+    "service": "GitHub",
+    "type": "recovered",
+    "previous": "major",
+    "current": "none",
+    "description": "All Systems Operational",
+    "detectedAt": "2026. 12. 8. 오전 5:00:56"
   }
 ]

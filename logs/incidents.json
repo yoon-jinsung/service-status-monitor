@@ -8296,5 +8296,14 @@
     "current": "major",
     "description": "Slack status: active",
     "detectedAt": "2026. 12. 9. 오전 7:25:35"
+  },
+  {
+    "id": "df2fd078-d418-45c7-99a4-12a339f3f689",
+    "service": "Claude",
+    "type": "degraded",
+    "previous": "none",
+    "current": "minor",
+    "description": "Partially Degraded Service",
+    "detectedAt": "2026. 12. 9. 오전 10:20:29"
   }
 ]

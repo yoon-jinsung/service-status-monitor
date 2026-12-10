@@ -1,18 +1,18 @@
 {
-  "lastChecked": "2026-12-10T18:00:48.970Z",
+  "lastChecked": "2026-12-10T18:05:29.304Z",
   "services": {
     "GitHub": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "lastChanged": "2026-12-10T17:30:49.673Z",
-      "lastNotified": "2026-12-10T17:30:49.673Z",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "lastChanged": "2026-12-10T18:05:29.304Z",
+      "lastNotified": "2026-12-10T18:05:29.304Z",
       "consecutiveFailures": 0
     },
     "Notion": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "lastChanged": "2026-12-02T10:20:32.006Z",
-      "lastNotified": "2026-12-02T10:20:32.006Z",
+      "indicator": "major",
+      "description": "Partial System Outage",
+      "lastChanged": "2026-12-10T18:05:29.304Z",
+      "lastNotified": "2026-12-10T18:05:29.304Z",
       "consecutiveFailures": 0
     },
     "Slack": {

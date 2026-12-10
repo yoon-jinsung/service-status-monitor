@@ -8332,5 +8332,23 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 11. 오전 2:30:49"
+  },
+  {
+    "id": "0f2a66ad-ced4-4586-a140-0c5df1b7e286",
+    "service": "GitHub",
+    "type": "degraded",
+    "previous": "none",
+    "current": "minor",
+    "description": "Partially Degraded Service",
+    "detectedAt": "2026. 12. 11. 오전 3:05:29"
+  },
+  {
+    "id": "f082dfed-26f4-4a40-b5c8-8f82ef5df952",
+    "service": "Notion",
+    "type": "degraded",
+    "previous": "none",
+    "current": "major",
+    "description": "Partial System Outage",
+    "detectedAt": "2026. 12. 11. 오전 3:05:29"
   }
 ]

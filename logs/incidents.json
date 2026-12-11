@@ -8377,5 +8377,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 11. 오전 10:20:29"
+  },
+  {
+    "id": "0f0a07ca-c962-46a4-a4a7-9df881134934",
+    "service": "Notion",
+    "type": "recovered",
+    "previous": "major",
+    "current": "none",
+    "description": "All Systems Operational",
+    "detectedAt": "2026. 12. 11. 오후 1:25:29"
   }
 ]

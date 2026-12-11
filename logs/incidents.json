@@ -8368,5 +8368,14 @@
     "current": "minor",
     "description": "Minor Service Outage",
     "detectedAt": "2026. 12. 11. 오전 9:50:32"
+  },
+  {
+    "id": "000e8503-a927-4867-a602-cd8fc57f4cb1",
+    "service": "Claude",
+    "type": "recovered",
+    "previous": "minor",
+    "current": "none",
+    "description": "All Systems Operational",
+    "detectedAt": "2026. 12. 11. 오전 10:20:29"
   }
 ]

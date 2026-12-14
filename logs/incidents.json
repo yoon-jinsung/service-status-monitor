@@ -8404,5 +8404,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 14. 오전 4:35:26"
+  },
+  {
+    "id": "b121c246-74ea-4cd8-b1a1-045fcccc5bd3",
+    "service": "Notion",
+    "type": "degraded",
+    "previous": "none",
+    "current": "minor",
+    "description": "Partial System Degradation",
+    "detectedAt": "2026. 12. 14. 오후 7:30:49"
   }
 ]

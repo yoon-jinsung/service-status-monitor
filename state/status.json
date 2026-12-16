@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-16T14:00:54.107Z",
+  "lastChecked": "2026-12-16T14:05:30.766Z",
   "services": {
     "GitHub": {
       "indicator": "none",
@@ -20,7 +20,7 @@
       "description": "Slack status: active",
       "lastChanged": "2026-12-08T22:25:35.558Z",
       "lastNotified": "2026-12-08T22:25:35.558Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     "API Gateway (Seoul)": {
       "indicator": "none",

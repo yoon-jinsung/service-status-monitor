@@ -8431,5 +8431,14 @@
     "current": "none",
     "description": "Slack is operating normally",
     "detectedAt": "2026. 12. 18. 오전 4:25:29"
+  },
+  {
+    "id": "5ba47c3c-ace7-4afb-897a-561ffc87dd92",
+    "service": "Claude",
+    "type": "degraded",
+    "previous": "none",
+    "current": "minor",
+    "description": "Minor Service Outage",
+    "detectedAt": "2026. 12. 19. 오전 12:30:53"
   }
 ]

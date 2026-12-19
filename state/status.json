@@ -1,12 +1,12 @@
 {
-  "lastChecked": "2026-12-19T09:25:29.386Z",
+  "lastChecked": "2026-12-19T09:30:43.155Z",
   "services": {
     "GitHub": {
       "indicator": "none",
       "description": "All Systems Operational",
       "lastChanged": "2026-12-13T19:35:26.088Z",
       "lastNotified": "2026-12-13T19:35:26.088Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 0
     },
     "Notion": {
       "indicator": "none",
@@ -41,7 +41,7 @@
       "description": "All Systems Operational",
       "lastChanged": "2026-12-18T15:35:29.187Z",
       "lastNotified": "2026-12-18T15:35:29.187Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 0
     }
   }
 }

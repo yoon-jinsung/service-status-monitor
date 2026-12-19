@@ -8449,5 +8449,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 19. 오전 12:35:29"
+  },
+  {
+    "id": "15c31932-b318-4b4b-b592-33b0950e0da3",
+    "service": "Claude",
+    "type": "degraded",
+    "previous": "none",
+    "current": "minor",
+    "description": "Partially Degraded Service",
+    "detectedAt": "2026. 12. 20. 오전 3:00:46"
   }
 ]

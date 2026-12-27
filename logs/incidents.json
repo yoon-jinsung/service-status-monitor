@@ -8494,5 +8494,14 @@
     "current": "minor",
     "description": "Partially Degraded Service",
     "detectedAt": "2026. 12. 27. 오후 8:25:35"
+  },
+  {
+    "id": "3652eef8-7e9d-4249-9c26-2683c212ed76",
+    "service": "Claude",
+    "type": "recovered",
+    "previous": "minor",
+    "current": "none",
+    "description": "All Systems Operational",
+    "detectedAt": "2026. 12. 27. 오후 10:15:53"
   }
 ]

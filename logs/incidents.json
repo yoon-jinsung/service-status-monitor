@@ -8503,5 +8503,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 27. 오후 10:15:53"
+  },
+  {
+    "id": "bdc4d7be-9e99-4ac5-a514-04aed5fd58cc",
+    "service": "Slack",
+    "type": "degraded",
+    "previous": "none",
+    "current": "major",
+    "description": "Slack status: active",
+    "detectedAt": "2026. 12. 30. 오전 12:40:36"
   }
 ]

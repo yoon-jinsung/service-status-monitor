@@ -8521,5 +8521,14 @@
     "current": "minor",
     "description": "Partially Degraded Service",
     "detectedAt": "2026. 12. 30. 오후 9:15:37"
+  },
+  {
+    "id": "4d37f51a-d10b-4073-a3d7-af9a03946744",
+    "service": "Slack",
+    "type": "recovered",
+    "previous": "major",
+    "current": "none",
+    "description": "Slack is operating normally",
+    "detectedAt": "2026. 12. 30. 오후 11:45:35"
   }
 ]

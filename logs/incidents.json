@@ -8557,5 +8557,14 @@
     "current": "none",
     "description": "All Systems Operational",
     "detectedAt": "2026. 12. 31. 오전 9:20:36"
+  },
+  {
+    "id": "6977ca4b-3c3a-40dc-9f43-328a5334452f",
+    "service": "Claude",
+    "type": "degraded",
+    "previous": "none",
+    "current": "minor",
+    "description": "Partially Degraded Service",
+    "detectedAt": "2027. 1. 1. 오전 2:35:27"
   }
 ]

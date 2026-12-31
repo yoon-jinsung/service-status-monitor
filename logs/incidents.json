@@ -8548,5 +8548,14 @@
     "current": "minor",
     "description": "Partially Degraded Service",
     "detectedAt": "2026. 12. 31. 오전 5:10:39"
+  },
+  {
+    "id": "265e61c7-8ef2-4117-a1aa-364feba4057b",
+    "service": "GitHub",
+    "type": "recovered",
+    "previous": "minor",
+    "current": "none",
+    "description": "All Systems Operational",
+    "detectedAt": "2026. 12. 31. 오전 9:20:36"
   }
 ]

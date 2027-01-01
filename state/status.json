@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2027-01-01T09:30:45.272Z",
+  "lastChecked": "2027-01-01T09:35:24.282Z",
   "services": {
     "GitHub": {
       "indicator": "none",
@@ -9,10 +9,10 @@
       "consecutiveFailures": 0
     },
     "Notion": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "lastChanged": "2026-12-23T15:50:38.369Z",
-      "lastNotified": "2026-12-23T15:50:38.369Z",
+      "indicator": "minor",
+      "description": "Partial System Degradation",
+      "lastChanged": "2027-01-01T09:35:24.282Z",
+      "lastNotified": "2027-01-01T09:35:24.282Z",
       "consecutiveFailures": 0
     },
     "Slack": {
